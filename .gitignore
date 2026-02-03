@@ -1,0 +1,14 @@
+﻿# Ignore private keys
+*.pem
+*.key
+.env
+
+# Ignore large model files
+*.gguf
+*.bin
+models/
+
+# Ignore Python cache and venv
+__pycache__/
+venv/
+*.pyc
